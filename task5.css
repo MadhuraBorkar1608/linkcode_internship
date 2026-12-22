@@ -1,12 +1,12 @@
 
 .parent{
-    background-color: darkkhaki;
-    height: 582px;  
+   background-color:lightgray;  
+   height: 582px;
 }
 .child{
     border: none;
     border-radius: 15px;
-    height: 440px;
+    height: 420px;
     width: 350px;
    display: inline-block;
    background-color:lavenderblush;
@@ -17,29 +17,39 @@
 #child2{ 
     margin-right: 20px;  
 }
-img{
+.innerchild1{
     height: 210px;
     width: 350px;
-    border-top-left-radius: 15px;
-    border-top-right-radius: 15px;
-    border-bottom-left-radius: 50%;
-    border-bottom-right-radius: 50%;
+    
+    background-color: rgb(15, 105, 165);
+    border-radius: 15px;
+    
+}
+img{
+    height: 130px;
+    width: 130px;
+    border-radius: 50%;
+    border: 6px double white;
+    margin-top: 30px;
+    margin-left: 100px;
 }
 h2{
     margin-left: 20px;
-    font-family: Georgia, 'Times New Roman', Times, serif
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 p{
-    margin-left: 7px;
-    margin-right: 7px;
-    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 button{
     height: 40px;
     width: 100px;
-    background-color: khaki;
+    background-color: rgb(15, 105, 165);
     border-radius: 5px;
-   border: none;
-   font-size: medium;
-   font-family: Georgia, 'Times New Roman', Times, serif;
+    border: none;
+    font-size: medium;
+    -webkit-text-fill-color: antiquewhite;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   
 }
