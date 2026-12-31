@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+#parent{
+    background-size: 100% 100%;
+    background-image: url(./netflixbg.jpg);
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+#foreground{
+    background-color: rgba(0, 0, 0, 0.8);
+    height: 100%;
+    width: 100%;
+}
+#container1{
+    height: 80px;
+    width: 1050px;
+    margin: 0px;
+    display: inline-block;
+}
+#name{
+    color: rgb(255, 30, 30);
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-size: 50px;
+    font-style: normal;
+    margin-left: 40px;
+    margin-top: 10px;
+}
+#signin{
+   position: absolute;
+   top: 30px;
+   right: 30px;
+    height: 33px;
+    width: 90px;
+    color: rgb(250, 250, 250);
+    background-color: rgb(255, 30, 30);
+    font-size: 15px;
+    font-family: "Geist", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    border: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+select{
+    position: absolute;
+    top: 28px;
+    right: 140px;
+    height: 38px;
+    width: 100px;
+    font-family: "Geist", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;    
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+#title1{
+    color: white;
+    font-family: "Geist", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    position: absolute;
+    top: 180px;
+    left: 480px;
+    font-size: 50px;
+    text-align: center;
+}
+#title2{
+    color: white;
+    font-family: "Geist", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    position: absolute;
+    top: 340px;
+    left: 540px;
+    font-size: 19px;
+    
+}
+#title3{
+    color: white;
+    font-family: "Geist", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    position: absolute;
+    top: 400px;
+    left: 450px;
+    font-size: 15px;
+}
+input{
+    position: relative;
+    top: 340px;
+    left: 420px;
+    height: 40px;
+    width: 365px;
+    font-family: "Geist", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;    
+    font-size: 15px;
+    background-color: black;
+    color: white;
+    border: 0.5px solid rgb(102, 95, 95);
+    border-radius: 5px;
+    display: inline-block;
+}
+#getstarted{
+    position: relative;
+    top: 340px;
+    left: 430px;
+    height: 40px;
+    width: 180px;
+    color: rgb(250, 250, 250);
+    background-color: rgb(255, 30, 30);
+    font-size: 18px;
+    font-family: "Geist", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    border: none;
+    border-radius: 5px;
+    display: inline-block;
+}

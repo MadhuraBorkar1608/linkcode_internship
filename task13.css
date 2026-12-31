@@ -1,0 +1,46 @@
+
+nav{
+    height: 70px;
+    width: 100%;
+    border-radius: 50px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    box-shadow: 1px 8px 7px rgb(124, 124, 124);
+}
+i {
+    margin: 20px;
+    font-size: 30px;
+    color: white;
+}
+h1{
+    display: flex;
+    justify-self:left;
+    font-size: 30px;
+}
+ul{
+    width: 950px;
+    display: flex;
+    justify-content:space-evenly;
+    list-style: none;
+    font-size: large;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+h1{
+    color: white;
+}
+ul{
+    color: white;
+}
+button{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    font-weight:100px;
+    margin-right: 20px;
+    width: 120px;
+    height: 40px;
+    border-radius: 30px;
+    border: none;
+}

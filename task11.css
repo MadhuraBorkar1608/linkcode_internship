@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+#back{
+    background-size: 100% 100%;
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    margin: none;
+}
+h1{
+    color: white;
+    position: relative;
+    top: 40px;
+    margin: auto;
+}
+#face{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    position: relative;
+    top: 150px;
+    left: 520px;
+    background-color: rgb(255, 217, 0);
+}
+.eyebrows{
+    height: 7px;
+    width: 53px;
+    border-radius: 50%;
+    position: relative;
+    background-color: rgb(131, 32, 32);
+}
+#eyebrow1{
+    top: 70px;
+    left: 65px;
+    display: inline-block;
+    animation: eyebrowleft infinite 3s;
+
+}
+#eyebrow2{
+    top: 60px;
+    left: 175px;
+    animation: eyebrowright infinite 3s;
+}
+@keyframes eyebrowleft {
+    0%{top: 70px;}
+    50%{top: 30px;}
+    100%{top: 70px;}
+}
+@keyframes eyebrowright {
+    0%{top: 60px;}
+    50%{top: 20px;}
+    100%{top: 60px;}    
+}
+.eyes{
+    height: 60px;
+    width: 45px;
+    border-radius: 50%;
+    position: relative;
+    background-color: white;
+}
+#eye1{
+    top: 80px;
+    left: 70px;
+    display: inline-block;
+}
+#eye2{
+    top: 20px;
+    left: 180px;
+}
+.eyeballs{
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    border: 1px solid;
+    position: relative;
+    top: 20px;
+    left: 2px;
+    background-color: black;
+    animation: eyeball infinite 3s;
+}
+@keyframes eyeball {
+    0%{left: 2px;}
+    50%{left: 20px;}
+    100%{left: 2px;}
+}
+#mouth{
+    height: 70px;
+    width: 55px;
+    border-radius: 50%;
+    position: relative;
+    top: 40px;
+    left: 115px;
+    background-color: rgb(131, 32, 32);
+    animation: mouthmove infinite 3s;
+}
+@keyframes mouthmove {
+    0%{top: 30px; height: 70px;}
+    50%{top: 70px; height: 30px;}
+    100%{top: 30px; height: 70px;}
+}

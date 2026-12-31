@@ -1,0 +1,30 @@
+.box{
+   border: 10px solid white;
+}
+#parent{
+    height: 280px;
+    width: 280px;
+    padding: 25px;
+    border-radius: 50px;
+    background-image: linear-gradient(203deg, rgb(133, 4, 133), rgb(216, 2, 180), rgb(255, 0, 43), rgb(255, 123, 0), rgb(255, 217, 0));
+}
+#child{
+    height: 200px;
+    width: 200px;
+    margin: 28px;
+    border-radius: 40px;
+}
+#innerchild1{
+    height: 85px;
+    width: 85px;
+    margin-left: 47px;
+    border-radius: 50%;
+}
+#innerchild2{
+    height: 13px;
+    width: 13px;
+    margin-top: 18px;
+    margin-left: 145px;
+    border-radius: 50%;
+    background-color: white;
+}

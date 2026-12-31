@@ -1,0 +1,195 @@
+
+#sun{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    position: absolute;
+    top: 150px;
+    left: 600px;
+    background-image: url(./sun.jpg);
+    background-size:cover;
+    box-shadow: inset -25px -10px 45px black;
+    animation: sunrotate infinite 5s;    
+}
+@keyframes sunrotate {
+      from {
+        background-position: 0% center;
+    }
+
+    to {
+        background-position: 300% center;
+    }
+}
+#orbitmercury{
+    height: 70px;
+    width: 380px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: 230px;
+    left: 480px;
+    transform: skewX(65deg);
+}
+#mercury {
+    width: 20px;
+    height: 20px;
+    background-image: url(./mercury.jpg);
+    background-size:cover;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    offset-path: path("M 860 265 C 901.45 284.33 849.99 300 745.06 300 C 640.12 300 521.45 284.33 480 265 C 438.55 245.67 490.01 230 594.94 230 C 699.88 230 818.55 245.67 860 265");
+    animation: revolve 5s linear infinite;
+}
+#orbitvenus{
+    height: 100px;
+    width: 430px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: 220px;
+    left: 455px;
+    transform: skewX(54deg);
+}
+#venus {
+    width: 25px;
+    height: 25px;
+    background-image: url(./venus.jpg);
+    background-size:cover;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    offset-path: path("M 885 270 C 885 297.614 788.768 320 670 320 C 551.232 320 455 297.614 455 270 C 455 242.386 551.232 220 670 220 C 788.768 220 885 242.386 885 270");
+    animation: revolve 8s linear infinite;
+}
+#orbitearth{
+    height: 130px;
+    width: 490px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: 210px;
+    left: 425px;
+    transform: skewX(52deg);
+
+}    
+#earth {
+    width: 25px;
+    height: 25px;
+    background-image: url(./earth.jpg);
+    background-size:cover;
+    border-radius: 50%;
+    position: absolute;
+    offset-path: path("M 915 275 C 960.95 310.90 888.51 340 753.20 340 C 617.89 340 470.95 310.90 425 275 C 379.05 239.10 451.49 210 586.80 210 C 722.11 210 869.05 239.10 915 275");
+    animation: revolve 10s linear infinite;
+}
+#orbitmars{
+    height: 160px;
+    width: 560px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: 200px;
+    left: 390px;
+    transform: skewX(50deg);
+}
+#mars {
+    width: 25px;
+    height: 25px;
+    background-image: url(./mars.jpg);
+    background-size:cover;
+    border-radius: 50%;
+    position: absolute;
+    offset-path: path("M 950 280 C 1002.65 324.18, 919.98 360, 765.34 360 C 610.70 360, 442.65 324.18, 390 280 C 337.35 235.82, 420.02 200, 574.66 200 C 729.30 200, 897.35 235.82, 950 280");
+    animation: revolve 12s linear infinite;
+}
+#orbitjupiter{
+    height: 210px;
+    width: 680px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: 190px;
+    left: 330px;
+    transform: skewX(48deg);
+}
+#jupiter {
+    width: 30px;
+    height: 30px;
+    background-image: url(./jupiter.jpg);
+    background-size:cover;
+    border-radius: 50%;
+    position: absolute;
+    offset-path: path("M 1010 295 C 1074.4 353, 974.38 400, 786.6 400 C 598.82 400, 394.4 353, 330 295 C 265.6 237, 365.62 190, 553.4 190 C 741.18 190, 945.6 237, 1010 295");
+    animation: revolve 18s linear infinite;
+}
+#orbitsaturn{
+    height: 260px;
+    width: 790px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: 180px;
+    left: 280px;
+    transform: skewX(46deg);
+}
+#saturn {
+    width: 55px;
+    height: 30px;
+    background-image: url(./saturn.jpg);
+    background-size: contain;
+    /*border-radius: 50%;*/
+    position: absolute;
+
+    offset-path: path("M 1070 310 C 1144.35 381.8, 1027.77 440, 809.62 440 C 591.47 440, 354.35 381.8, 280 310 C 205.65 238.2, 322.23 180, 540.38 180 C 758.53 180, 995.65 238.2, 1070 310");
+
+    animation: revolve 22s linear infinite;
+}
+#orbituranus{
+    height: 320px;
+    width: 890px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: 170px;
+    left: 230px;
+    transform: skewX(44deg);
+}
+#uranus {
+    width: 25px;
+    height: 25px;
+    background-image: url(./uranus.jpg);
+    background-size:cover;
+    border-radius: 50%;
+    position: absolute;
+    offset-path: path("M 1120 330 C 1205.33 418.37, 1075.28 490, 829.51 490 C 583.74 490, 315.33 418.37, 230 330 C 144.67 241.63, 274.72 170, 520.49 170 C 766.26 170, 1034.67 241.63, 1120 330");
+    animation: revolve 26s linear infinite;
+}
+
+#orbitneptune{
+    height: 380px;
+    width: 990px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: 160px;
+    left: 180px;
+    transform: skewX(42deg);
+}
+#neptune {
+    width: 25px;
+    height: 25px;
+    background-image: url(./neptune.jpg);
+    background-size:cover;
+    border-radius: 50%;
+    position: absolute;
+    offset-path: path("M 1170 350 C 1264.49 454.93, 1119.38 540, 846.08 540 C 572.78 540, 274.49 454.93, 180 350 C 85.51 245.07, 230.62 160, 503.92 160 C 777.22 160, 1075.51 245.07, 1170 350");
+    animation: revolve 30s linear infinite;
+}
+@keyframes revolve {
+    to {
+        offset-distance: 100%;
+    }
+}

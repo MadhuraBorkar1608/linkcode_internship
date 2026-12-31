@@ -1,0 +1,7 @@
+.circle{
+    border: 1px solid;
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    background: conic-gradient(red 0deg, 45deg, green 45deg, 90deg, blue 90deg, 135deg, orange 135deg, 180deg, yellow 180deg 225deg, black 225deg, 270deg, rgb(252, 132, 152) 270deg, 315deg, rgb(90, 181, 211) 315deg);
+}
